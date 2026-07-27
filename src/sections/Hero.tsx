@@ -218,7 +218,7 @@ hover:shadow-[18px_18px_0_#BCA7DB]
 >
 
 <img
-src="/profile.JPG"
+src="/profile.PNG"
 alt="Zasia"
 
 className="
