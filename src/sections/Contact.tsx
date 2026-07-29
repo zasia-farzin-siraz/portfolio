@@ -70,34 +70,6 @@ function Contact() {
               or exciting collaboration opportunities.
             </p>
 
-            <a
-              href={`mailto:${personal.email}`}
-              className="
-              inline-block
-
-              border-4
-
-              border-[#BCA7DB]
-
-              bg-[#F8DDE3]
-
-              px-8
-
-              py-4
-
-              font-bold
-
-              text-[#49355A]
-
-              shadow-[6px_6px_0_#BCA7DB]
-
-              transition-all
-
-              hover:-translate-y-1
-              "
-            >
-              Send Email ✉
-            </a>
 
           </div>
 

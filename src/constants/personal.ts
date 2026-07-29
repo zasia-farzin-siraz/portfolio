@@ -3,7 +3,7 @@ export const personal = {
   title: "Computer Science Graduate | AI/ML & Web Developer",
   email: "zasia.f20@gmail.com",
   github: "https://github.com/zasia-farzin-siraz",
-  linkedin: "https://www.linkedin.com/in/zasia-siraz",
+  linkedin: "https://www.linkedin.com/in/zasia-siraz-13b85b257",
   cv: "/zasia_farzin_siraz_cv.pdf",
   location: "Dhaka, Bangladesh",
 

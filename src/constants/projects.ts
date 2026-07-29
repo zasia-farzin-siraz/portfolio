@@ -14,7 +14,6 @@ export const projects = [
       "A deep learning project using CNN and LSTM models to predict ICU patient mortality risk.",
     tech: ["Python", "TensorFlow", "CNN", "LSTM"],
     github: "",
-    demo: "",
     image: "/projects/icu.png",
   },
   {
@@ -50,7 +49,6 @@ export const projects = [
     github:
       "https://github.com/zasia-farzin-siraz/Ford-Car-Price-Prediction",
 
-    demo:"Coming Soon",
     
     tech:[
       "Python",

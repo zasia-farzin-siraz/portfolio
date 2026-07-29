@@ -5,7 +5,7 @@ const timeline = [
   {
     title: "B.Sc. Computer Science & Engineering",
     subtitle: "BRAC University",
-    year: "2021 – 2026",
+    year: "2022 – 2026",
     description:
       "Completed coursework in software engineering, artificial intelligence, databases, web development and human-computer interaction.",
     emoji: "🎓",
