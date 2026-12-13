@@ -10,19 +10,9 @@ const items = [
     "Combined extended LSTM and CNN layers to estimate ICU mortality risk from MIMIC-III and MIMIC-IV records. The model reached about 91% accuracy in my thesis evaluation.",
   ],
   [
-    "2025 – 2026",
-    "Team development · LifeLine",
-    "Worked in an Agile team to build authentication, community events and location-based resource matching with React, Flask and Google Maps.",
-  ],
-  [
     "2022 – 2026",
     "BSc in Computer Science and Engineering",
     "BRAC University · Coursework included artificial intelligence, databases, software engineering and human-computer interaction.",
-  ],
-  [
-    "Team project",
-    "Gesture-controlled robotic vehicle",
-    "Programmed Arduino and STM32 microcontrollers with teammates to turn hand gestures into steering commands in real time.",
   ],
 ];
 export default function Experience() {
