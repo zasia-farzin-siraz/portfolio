@@ -109,7 +109,7 @@ nav button {
   display: none;
 }
 .btn,
-#projects button {
+#projects .heading button {
   background: white;
   border: 2px solid var(--ink);
   box-shadow: 4px 4px var(--ink);
@@ -119,14 +119,14 @@ nav button {
   border-radius: 5px;
 }
 nav .btn,
-#projects button[aria-pressed="true"] {
+#projects .heading button[aria-pressed="true"] {
   background: var(--lilac);
 }
 nav .btn {
   padding: 10px 16px;
 }
 .btn:hover,
-#projects button:hover {
+#projects .heading button:hover {
   transform: translate(-2px, -2px);
   box-shadow: 6px 6px var(--ink);
   color: var(--ink);
@@ -311,7 +311,7 @@ section.wrap + section {
 .skills {
   margin-top: 36px;
 }
-#projects button {
+#projects .heading button {
   padding: 8px 12px;
   font-size: 14px;
   box-shadow: 3px 3px;
@@ -480,4 +480,92 @@ footer {
     animation: none !important;
     transition: none !important;
   }
+}
+.cards article {
+  position: relative;
+  transition:
+    transform 0.24s ease,
+    box-shadow 0.24s ease;
+}
+.expand {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-start;
+  padding: 12px;
+}
+.expand svg,
+.detail-bar button {
+  background: white;
+  border: 2px solid;
+  border-radius: 6px;
+  padding: 8px;
+  width: 38px;
+  height: 38px;
+  box-shadow: 3px 3px var(--ink);
+}
+.cards .copy a {
+  position: relative;
+}
+.expand:focus-visible {
+  outline: 4px solid #913b82;
+  outline-offset: -5px;
+}
+.expand:hover svg,
+.detail-bar button:hover {
+  background: var(--pink);
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .cards article:hover {
+    transform: translateY(-7px);
+    box-shadow: 8px 12px var(--ink);
+  }
+}
+html:has(#projects dialog[open]) {
+  overflow: hidden;
+}
+#projects dialog {
+  margin: auto;
+  color: var(--ink);
+  width: min(1050px, 93vw);
+  max-height: 90dvh;
+  border: 3px solid;
+  border-radius: 10px;
+  box-shadow: 7px 7px var(--ink);
+  overscroll-behavior: contain;
+}
+#projects dialog[open] {
+  animation: reveal 0.22s ease-out;
+}
+@keyframes reveal {
+  from {
+    opacity: 0;
+    transform: scale(0.95) translateY(10px);
+  }
+}
+#projects dialog::backdrop {
+  background: #21142dbd;
+  backdrop-filter: blur(4px);
+}
+.detail-bar {
+  position: sticky;
+  top: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--lilac);
+  padding: 9px 18px;
+  border-bottom: 2px solid;
+}
+.detail img {
+  width: 100%;
+  max-height: 51dvh;
+  object-fit: contain;
+  background: var(--paper);
+  border-bottom: 2px solid;
+}
+.detail p {
+  max-width: 75ch;
+  font-size: 1.06rem;
 }
