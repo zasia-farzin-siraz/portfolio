@@ -6,5 +6,5 @@ export const personal = {
   location: "Dhaka, Bangladesh",
   cv: "/zasia_farzin_siraz_cv.pdf",
   description:
-    "I’m Zasia Farzin Siraz, a CSE graduate from BRAC University. I build machine learning models and web apps that help people explore data, from movie reviews to telecom subscriptions.",
+    "I’m Zasia Farzin Siraz, a CSE graduate from BRAC University. I build web apps that help people explore data, from classifying movie reviews to answering questions in plain language with AI.",
 };

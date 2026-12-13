@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { projects } from "../constants/projects";
-import { FiHeart, FiUsers } from "react-icons/fi";
+import { FiDatabase } from "react-icons/fi";
 export default function Projects() {
   const [filter, setFilter] = useState("All");
   return (
@@ -32,8 +32,8 @@ export default function Projects() {
                 />
               ) : (
                 <div className="art" aria-hidden="true">
-                  {p.github ? <FiHeart /> : <FiUsers />}
-                  <strong>{p.github ? "KNN" : "Gradient boosting"}</strong>
+                  <FiDatabase />
+                  <strong>Ask → Query → Report</strong>
                 </div>
               )}
               <div className="copy">
@@ -49,7 +49,6 @@ export default function Projects() {
                         : "Live demo ↗"}
                     </a>
                   )}
-                  {!p.github && !p.demo && <b>Work in progress</b>}
                 </div>
               </div>
             </article>

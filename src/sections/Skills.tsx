@@ -1,7 +1,13 @@
 const groups = [
   ["Languages", "Python, TypeScript, JavaScript, C++, HTML, CSS"],
-  ["Machine learning", "scikit-learn, TensorFlow, NLTK, pandas, NumPy"],
-  ["Web development", "React, Flask, Streamlit, Tailwind CSS, Vite"],
+  [
+    "AI & machine learning",
+    "LLMs, RAG, MCP, scikit-learn, TensorFlow, NLTK, pandas, NumPy",
+  ],
+  [
+    "Web development",
+    "API integration, React, Flask, Streamlit, Tailwind CSS, Vite",
+  ],
   ["Data & tools", "PostgreSQL, SQLite, Firebase, Git, GitHub, Figma, VS Code"],
 ];
 export default function Skills() {

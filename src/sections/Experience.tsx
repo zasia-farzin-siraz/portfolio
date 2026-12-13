@@ -1,4 +1,5 @@
 const items = [
+  ["Present", "Internship", ""],
   [
     "May 2026",
     "Undergraduate thesis · BRAC University",
@@ -29,7 +30,7 @@ export default function Experience() {
           <article key={title}>
             <b>{date}</b>
             <h3>{title}</h3>
-            <p>{body}</p>
+            {body && <p>{body}</p>}
           </article>
         ))}
       </div>

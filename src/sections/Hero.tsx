@@ -12,8 +12,8 @@ export default function Hero() {
     <section id="home">
       <div className="wrap hero">
         <div>
-          <a className="status" href="#contact">
-            Open to work
+          <a className="status" href="#experience">
+            Currently interning
           </a>
           <h1 className="pixel">
             Hi, I’m <span>Zasia!</span>

@@ -10,6 +10,13 @@ type Project = {
 };
 export const projects: Project[] = [
   {
+    title: "MCP Reporting Assistant",
+    category: "Machine learning",
+    tech: "LLM · RAG · MCP · API",
+    description:
+      "Ask a question in plain language, review the SQL and turn the results into a report. The assistant retrieves relevant context for the language model and connects to reporting tools through MCP and an API.",
+  },
+  {
     title: "Sentiment Analysis Dashboard",
     category: "Machine learning",
     description:
@@ -37,21 +44,6 @@ export const projects: Project[] = [
     tech: "TensorFlow · Extended LSTM · CNN",
     image: "icu",
     demo: "#experience",
-  },
-  {
-    title: "Customer Churn Prediction",
-    category: "Machine learning",
-    description:
-      "Compared four classifiers on telecom customer data and saved a gradient boosting model. The Streamlit interface for testing contract and billing details is in progress.",
-    tech: "Python · pandas · scikit-learn",
-  },
-  {
-    title: "Heart Disease Prediction",
-    category: "Machine learning",
-    description:
-      "An educational app that encodes and scales inputs such as chest pain type and ECG results, then uses nearest neighbors to classify examples into two risk groups.",
-    tech: "Python · Streamlit · KNN",
-    github: personal.github + "/Heart-Disease-Prediction",
   },
   {
     title: "Ford Car Price Prediction",
