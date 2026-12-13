@@ -10,11 +10,11 @@ type Project = {
 };
 export const projects: Project[] = [
   {
-    title: "MCP Reporting Assistant",
+    title: "Confidential AI Project",
     category: "Machine learning",
-    tech: "LLM · RAG · MCP · API",
+    tech: "Applied AI",
     description:
-      "Ask a question in plain language, review the SQL and turn the results into a report. The assistant retrieves relevant context for the language model and connects to reporting tools through MCP and an API.",
+      "I worked on an AI application for a private organization. I can discuss my general technical skills while keeping the use case, code and architecture private.",
   },
   {
     title: "Sentiment Analysis Dashboard",

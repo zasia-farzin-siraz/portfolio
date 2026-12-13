@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { projects } from "../constants/projects";
-import { FiDatabase } from "react-icons/fi";
+import { FiLock } from "react-icons/fi";
 export default function Projects() {
   const [filter, setFilter] = useState("All");
   return (
@@ -32,8 +32,8 @@ export default function Projects() {
                 />
               ) : (
                 <div className="art" aria-hidden="true">
-                  <FiDatabase />
-                  <strong>Ask → Query → Report</strong>
+                  <FiLock />
+                  <strong>Private project</strong>
                 </div>
               )}
               <div className="copy">

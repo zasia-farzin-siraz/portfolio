@@ -1,5 +1,9 @@
 const items = [
-  ["Present", "Internship", ""],
+  [
+    "15 August 2026 – Present",
+    "Intern · Sonali Intellect Limited",
+    "Research & Development department. Scheduled to finish on 15 February 2027.",
+  ],
   [
     "May 2026",
     "Undergraduate thesis · BRAC University",
