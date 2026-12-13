@@ -135,8 +135,7 @@ nav .btn {
   background: var(--pink);
 }
 #home,
-#contact,
-.art {
+#contact {
   background-color: #fff1f6;
   background-image:
     linear-gradient(#d6b5d539 1px, transparent 1px),
@@ -323,15 +322,15 @@ section.wrap + section {
   flex-direction: column;
   overflow: hidden;
 }
-.cards img,
-.art {
+.cards img {
   aspect-ratio: 16/9;
   width: 100%;
   object-fit: cover;
   border-bottom: 2px solid;
 }
-.art {
-  background-color: #eae2ff;
+.cards img[src="/projects/enterprise-ai.png"] {
+  object-fit: contain;
+  background: white;
 }
 .copy,
 .skills article {

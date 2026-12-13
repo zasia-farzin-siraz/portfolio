@@ -1,4 +1,3 @@
-import AssistantPreview from "../components/AssistantPreview";
 import { useState } from "react";
 import { projects } from "../constants/projects";
 import { FiLock } from "react-icons/fi";
@@ -25,15 +24,11 @@ export default function Projects() {
           .filter((p) => filter === "All" || p.category === filter)
           .map((p) => (
             <article key={p.title}>
-              {p.image ? (
-                <img
-                  loading="lazy"
-                  src={"/projects/" + p.image + ".png"}
-                  alt=""
-                />
-              ) : (
-                <AssistantPreview />
-              )}
+              <img
+                loading="lazy"
+                src={"/projects/" + p.image + ".png"}
+                alt={p.title + " interface"}
+              />
               <div className="copy">
                 <b>{p.tech}</b>
                 <h3>{p.title}</h3>

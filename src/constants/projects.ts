@@ -4,7 +4,7 @@ type Project = {
   description: string;
   category: string;
   tech: string;
-  image?: string;
+  image: string;
   confidential?: boolean;
   github?: string;
   demo?: string;
@@ -14,6 +14,7 @@ export const projects: Project[] = [
     title: "Enterprise AI Assistant",
     category: "Machine learning",
     confidential: true,
+    image: "enterprise-ai",
     tech: "LLM · RAG · MCP · SQL · API integration · NLP",
     description:
       "I’m helping build an AI assistant that lets people ask questions about structured data in everyday language. My work involves retrieval-augmented generation and connecting language models to tools through APIs.",
