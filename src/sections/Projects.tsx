@@ -1,3 +1,4 @@
+import AssistantPreview from "../components/AssistantPreview";
 import { useState } from "react";
 import { projects } from "../constants/projects";
 import { FiLock } from "react-icons/fi";
@@ -31,16 +32,21 @@ export default function Projects() {
                   alt=""
                 />
               ) : (
-                <div className="art" aria-hidden="true">
-                  <FiLock />
-                  <strong>Private project</strong>
-                </div>
+                <AssistantPreview />
               )}
               <div className="copy">
                 <b>{p.tech}</b>
                 <h3>{p.title}</h3>
                 <p>{p.description}</p>
                 <div className="row">
+                  {p.confidential && (
+                    <small>
+                      <FiLock className="inline" aria-hidden="true" />{" "}
+                      Confidential · In progress
+                      <br />
+                      Code and demo are private.
+                    </small>
+                  )}
                   {p.github && <a href={p.github}>GitHub ↗</a>}
                   {p.demo && (
                     <a href={p.demo}>

@@ -5,16 +5,18 @@ type Project = {
   category: string;
   tech: string;
   image?: string;
+  confidential?: boolean;
   github?: string;
   demo?: string;
 };
 export const projects: Project[] = [
   {
-    title: "Confidential AI Project",
+    title: "Enterprise AI Assistant",
     category: "Machine learning",
-    tech: "Applied AI",
+    confidential: true,
+    tech: "LLM · RAG · MCP · SQL · API integration · NLP",
     description:
-      "I worked on an AI application for a private organization. I can discuss my general technical skills while keeping the use case, code and architecture private.",
+      "I’m helping build an AI assistant that lets people ask questions about structured data in everyday language. My work involves retrieval-augmented generation and connecting language models to tools through APIs.",
   },
   {
     title: "Sentiment Analysis Dashboard",

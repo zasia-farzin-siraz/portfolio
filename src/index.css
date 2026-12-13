@@ -318,8 +318,7 @@ section.wrap + section {
   box-shadow: 3px 3px;
 }
 .cards article,
-.copy,
-.art {
+.copy {
   display: flex;
   flex-direction: column;
   overflow: hidden;
@@ -332,13 +331,7 @@ section.wrap + section {
   border-bottom: 2px solid;
 }
 .art {
-  align-items: center;
-  justify-content: center;
   background-color: #eae2ff;
-  gap: 12px;
-}
-.art svg {
-  font-size: 64px;
 }
 .copy,
 .skills article {
