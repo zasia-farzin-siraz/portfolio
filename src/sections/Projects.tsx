@@ -1,6 +1,6 @@
 import { useRef, useState } from "react";
 import { projects } from "../constants/projects";
-import { FiLock, FiMaximize2, FiX } from "react-icons/fi";
+import { FiLock, FiX } from "react-icons/fi";
 
 type Project = (typeof projects)[number];
 function ProjectCopy({ p }: { p: Project }) {
@@ -61,9 +61,7 @@ export default function Projects() {
                   setSelected(p);
                   dialog.current?.showModal();
                 }}
-              >
-                <FiMaximize2 />
-              </button>
+              />
               <img
                 loading="lazy"
                 src={"/projects/" + p.image + ".png"}

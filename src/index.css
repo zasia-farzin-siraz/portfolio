@@ -495,7 +495,6 @@ footer {
   align-items: flex-start;
   padding: 12px;
 }
-.expand svg,
 .detail-bar button {
   background: white;
   border: 2px solid;
@@ -512,7 +511,6 @@ footer {
   outline: 4px solid #913b82;
   outline-offset: -5px;
 }
-.expand:hover svg,
 .detail-bar button:hover {
   background: var(--pink);
 }
